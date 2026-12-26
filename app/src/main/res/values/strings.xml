@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">MISKITO AI</string>
+    <string name="app_subtitle">Traductor Español ↔ Miskito</string>
+    <string name="nav_translator">Traductor</string>
+    <string name="nav_dictionary">Diccionario</string>
+    <string name="nav_favorites">Favoritos</string>
+    <string name="nav_history">Historial</string>
+    <string name="lang_spanish">Español</string>
+    <string name="lang_miskito">Miskito</string>
+    <string name="action_translate">Traducir con IA</string>
+    <string name="action_translating">Traduciendo…</string>
+    <string name="action_swap">Intercambiar idiomas</string>
+    <string name="action_clear">Borrar texto</string>
+    <string name="action_copy">Copiar</string>
+    <string name="action_listen">Escuchar</string>
+    <string name="action_favorite">Favorito</string>
+    <string name="action_share">Compartir</string>
+    <string name="action_add_word">Agregar palabra</string>
+    <string name="action_info">Configuración y guía</string>
+    <string name="error_empty_input">Escribe una palabra, frase o texto para traducir.</string>
+    <string name="copied_message">Traducción copiada al portapapeles</string>
+    <string name="tts_miskito_notice">Lectura fonética aproximada (Android no incluye voz nativa Miskita).</string>
+</resources>
